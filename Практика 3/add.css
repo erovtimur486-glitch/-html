@@ -1,0 +1,15 @@
+a{
+    color: blue;
+}
+table{
+    border: 3px solid gray;
+}
+table tr:nth-child(even){
+    background-color: bisque;
+}
+table tr:nth-child(odd){
+    background-color:darksalmon;
+}
+th,td{
+    text-align: center;
+}

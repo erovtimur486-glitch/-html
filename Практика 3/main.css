@@ -1,0 +1,30 @@
+.headline{
+    background-color: rgb(108, 108, 108);
+    outline: 3px solid white;
+}
+.body{
+    outline: 3px solid rgb(108, 108, 108) ;
+    box-shadow: inset  0px 0px 0px 3px green;
+}
+.week{
+    color: aqua;
+    background-color: rgb(108, 108, 108);
+    outline: 3px solid white;
+}
+.time{
+    color:brown;
+}
+.step_1{
+    background-color: brown;
+    color: aliceblue;
+}
+.step_2{
+    background-color: orange;
+    color: darkgrey;
+}
+.step_3{
+    background-color: yellow;
+}
+#table_1{
+    width: 100%;
+}

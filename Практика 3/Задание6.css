@@ -1,0 +1,25 @@
+td,th{
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+}
+th:nth-child(odd),td:nth-child(odd){
+    background-color: darkgray;
+}
+th:nth-child(even),td:nth-child(even){
+    background-color: orange;
+}
+table{
+    border-spacing: 2px 2px;
+    width:700px ;
+    height: 300px;
+}
+th:first-child{
+    background-color: aliceblue;
+}
+th{
+    border-radius: 15px 15px 0 0;
+}
+td:first-child{
+    border-radius: 15px 0 0 15px;
+}

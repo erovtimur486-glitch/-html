@@ -1,0 +1,22 @@
+table{
+    width: 600px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin:  0 auto;
+}
+th:first-child{
+    width: 150px;
+}
+th{
+  border: 2px solid gray;
+  background-color: cadetblue;
+  height: 300px;
+  vertical-align:top;  
+}
+#tabl{
+    justify-items: center;
+    align-content: center;
+    display: flex;
+    width: 100%;
+    padding: 20px 0;
+}
